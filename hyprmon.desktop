@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=hyprmon
+Comment=Hyprland Monitor Manager
+Exec=hyprmon
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=monitor;display;screen;hyprland;
